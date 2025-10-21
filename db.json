@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "john@mail.com",
+      "password": "123abc"
+    },
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "email": "jane@mail.com",
+      "password": "456def"
+    },
+    {
+      "id": "d68f",
+      "name": "Pedro",
+      "email": "pedro@gmail.com",
+      "password": "hola1123"
+    },
+    {
+      "id": "42bc",
+      "name": "Dorian",
+      "email": "dorian@mail.com",
+      "password": "12345"
+    },
+    {
+      "id": "947d",
+      "name": "juan",
+      "email": "juan@mail.com",
+      "password": "jaunabc"
+    },
+    {
+      "id": "02a8",
+      "name": "dfdff",
+      "email": "dfgfd@mail.com",
+      "password": "jkjkjk"
+    },
+    {
+      "id": "a99b",
+      "name": "Juancho",
+      "email": "juancho@mail.com",
+      "password": "pd123"
+    },
+    {
+      "id": "9c0e",
+      "name": "Boni",
+      "email": "boni@mail.com",
+      "password": "234567"
+    },
+    {
+      "id": "0fd5",
+      "name": "nelson",
+      "email": "nelson@mail.com",
+      "password": "nel123"
+    },
+    {
+      "id": "08f6",
+      "name": "Sergio",
+      "email": "bsergio274@gmail.com",
+      "password": "bon234"
+    },
+    {
+      "id": "8a2e",
+      "name": "Juancho",
+      "email": "juanchito@mail.com",
+      "password": "123456"
+    },
+    {
+      "id": "2e66",
+      "name": "Pedro",
+      "email": "pedro@mail.com",
+      "password": "3456"
+    }
+  ]
+}
